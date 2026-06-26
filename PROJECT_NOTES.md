@@ -147,3 +147,11 @@ curl -I https://bloom.186.246.8.84.sslip.io
 - Active containers after cleanup: Bloom app, Bloom PostgreSQL, Family Dent app.
 - Post-cleanup checks passed: Bloom home `200`, Bloom `/api/products` OK, Family Dent health `healthy`.
 
+## GitHub Repository
+- Private GitHub repository: `git@github.com:slavabk-git/flower_shop_bloom-miniapp.git`.
+- Local repo initialized on branch `main`.
+- Initial commit: `410990e Initial Bloom mini app portfolio project`.
+- Deploy key used locally: `~/.ssh/bloom_github` with public key title `bloom-miniapp-deploy-key`.
+- First push to `origin/main` completed successfully.
+- Secrets are ignored: `.env`, `ADMIN_ACCESS.txt`, `node_modules`, `.next`, test results, real uploaded files.
+
