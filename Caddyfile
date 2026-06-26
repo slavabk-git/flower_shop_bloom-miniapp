@@ -1,0 +1,4 @@
+bloom.186.246.8.84.sslip.io {
+    encode gzip
+    reverse_proxy 127.0.0.1:8001
+}

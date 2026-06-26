@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+.next/
+out/
+
+# secrets
+.env
+.env*.local
+
+# database/data
+postgres-data/
+*.db
+
+# previews
+*preview*.png
+*updates*.png
+bloom-favorites-menu-check.png
+
+# system
+.DS_Store
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+ADMIN_ACCESS.txt
+admin-dashboard-production.png
+bloom-crm-stage2-production.png
+bloom-miniapp-catalog-db-production.png
+bloom-promo-local-check.png
+bloom-promo-debug.png
+bloom-promo-production-check.png
+bloom-admin-promo-production-check.png
+# build metadata
+*.tsbuildinfo
+pnpm-lock.yaml
+pnpm-workspace.yaml
+# uploaded runtime files
+/uploads/
+public/uploads/*
+!public/uploads/products/
+!public/uploads/products/.gitkeep
+test-results/

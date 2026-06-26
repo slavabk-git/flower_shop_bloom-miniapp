@@ -1,0 +1,35 @@
+{
+  "event": "order.created",
+  "source": "bloom-miniapp",
+  "sentAt": "2026-06-26T10:00:00.000Z",
+  "order": {
+    "id": 12,
+    "persisted": true,
+    "customer": {
+      "name": "Анна",
+      "phone": "+7 999 123-45-67",
+      "telegramUserId": "123456789"
+    },
+    "delivery": {
+      "address": "Москва, Цветочная 7",
+      "date": "2026-06-28",
+      "window": "14:00-16:00"
+    },
+    "items": [
+      {
+        "id": "bloom-nezhnost",
+        "name": "Нежность",
+        "price": 2990,
+        "quantity": 1,
+        "total": 2990
+      }
+    ],
+    "money": {
+      "subtotal": 2990,
+      "discountAmount": 299,
+      "promoCode": "BLOOM10",
+      "promoDiscountPercent": 10,
+      "total": 2691
+    }
+  }
+}
