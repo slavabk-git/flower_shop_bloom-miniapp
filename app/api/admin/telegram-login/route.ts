@@ -6,7 +6,7 @@ import { ADMIN_COOKIE_NAME } from '@/src/lib/adminAuth';
 const allowedTabs = new Set(['orders', 'products', 'promocodes']);
 
 function appUrl() {
-  return process.env.NEXT_PUBLIC_APP_URL || process.env.WEBAPP_URL || 'https://bloom.186.246.8.84.sslip.io';
+  return process.env.NEXT_PUBLIC_APP_URL || process.env.WEBAPP_URL || 'https://flower-shop-bloom-miniapp.vercel.app';
 }
 
 function loginSecret() {
