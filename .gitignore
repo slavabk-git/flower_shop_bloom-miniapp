@@ -42,3 +42,6 @@ public/uploads/*
 !public/uploads/products/
 !public/uploads/products/.gitkeep
 test-results/
+.env
+.env.*
+!.env.example
